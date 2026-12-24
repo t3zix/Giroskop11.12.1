@@ -56,7 +56,7 @@ private class SnowGlobeView(context: Context) : View(context) {
     override fun onSizeChanged(w: Int, h: Int, ow: Int, oh: Int) {
         super.onSizeChanged(w, h, ow, oh)
         if (w > 0 && h > 0 && bg == null) {
-            val raw = BitmapFactory.decodeResource(resources, R.drawable.I_bg)
+            val raw = BitmapFactory.decodeResource(resources, R.drawable.i_bg)
             bg = Bitmap.createScaledBitmap(raw, w, h, true) } }
     override fun onDraw(canvas: Canvas) {
         super.onDraw(canvas)
